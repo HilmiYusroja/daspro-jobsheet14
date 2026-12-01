@@ -14,6 +14,19 @@ public class Tugas1_11 {
         }
     }
 
+    static int penjumlahanIteratif(int n) {
+        int angka = 0;
+
+        for (int i = n; i >= 1; i--) {
+            System.out.print("Masukkan angka ke-" + i + ": ");
+            int m = input.nextInt();
+
+            angka += m;
+        }
+
+        return angka;
+    }
+
     public static void main(String[] args) {
         int angka;
 
@@ -21,5 +34,6 @@ public class Tugas1_11 {
         angka = input.nextInt();
 
         System.out.println(penjumlahan(angka));
+        System.out.println(penjumlahanIteratif(angka));
     }
 }
